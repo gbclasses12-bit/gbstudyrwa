@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GB STUDY — RWA Batches, Video Lectures, Notes &amp; DPP</title>
+    <meta name="description" content="GB STUDY — Free Batches, HD Video Lectures, PDF Notes &amp; DPPs." />
+    <meta property="og:title" content="GB STUDY — RWA Batches, Video Lectures, Notes &amp; DPP" />
+    <meta property="og:description" content="GB STUDY — Free Batches, HD Video Lectures, PDF Notes &amp; DPPs." />
+    <meta property="og:image" content="/assets/aistudio/gb-study-icon_5c58945d.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/assets/aistudio/gb-study-icon_5c58945d.png" />
+    <link rel="icon" href="/assets/aistudio/gb-study-icon_5c58945d.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('USER_THEME') || 'SYSTEM';
+          var isDark = t === 'DARK' || (t === 'SYSTEM' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-background text-foreground antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
